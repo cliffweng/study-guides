@@ -1,7 +1,13 @@
 ---
-title: Home
+title: Study Guides
+nav_label: Home
 layout: home
 nav_order: 1
+image:
+  path: /assets/images/og.png
+  height: 630
+  width: 1200
+  alt: Study Guides
 ---
 
 # Study Guides

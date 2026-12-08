@@ -4,7 +4,7 @@ The public directory of Cliff Weng study guides: Engineering / CS, Finance, and 
 
 **Live site:** https://cliffweng.com/study-guides/
 
-GitHub Pages publishes the same site at https://cliffweng.github.io/study-guides/ once Pages is enabled. Do not add a `CNAME`. `cliffweng.com` already serves the sibling guides, and this repo stays on the path above.
+`https://cliffweng.github.io/study-guides/` redirects there. `_config.yml` sets `url` to `https://cliffweng.com` so the canonical and Open Graph URLs match that host. Do not add a `CNAME`. `cliffweng.com` already serves the sibling guides, and this repo stays on the path above.
 
 ## Enabling GitHub Pages
 
@@ -14,7 +14,7 @@ Just the Docs is configured via `_config.yml` (`remote_theme: just-the-docs/just
 2. **Build and deployment → Source**: **Deploy from a branch**.
 3. Branch: `main` / folder: `/ (root)`.
 4. Save. The first build often takes a few minutes.
-5. Site publishes to https://cliffweng.github.io/study-guides/
+5. `https://cliffweng.github.io/study-guides/` redirects to https://cliffweng.com/study-guides/.
 
 GitHub Pages allows `jekyll-remote-theme`, which is what `remote_theme` in `_config.yml` uses. The expected public path on the existing host is https://cliffweng.com/study-guides/.
 

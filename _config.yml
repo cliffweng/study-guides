@@ -1,9 +1,11 @@
 title: Study Guides
+tagline: Directory of guides for builders
 description: >-
   A directory of Cliff Weng study guides for builders — engineering,
   finance, and founders — and for anyone else who wants the same pages.
 baseurl: "/study-guides"
-url: "https://cliffweng.github.io"
+# cliffweng.github.io/study-guides/ 301s to this host. Do not add a CNAME.
+url: "https://cliffweng.com"
 
 remote_theme: just-the-docs/just-the-docs
 
@@ -20,7 +22,7 @@ search:
   preview_words_before: 5
   preview_words_after: 10
   tokenizer_separator: /[\s/]+/
-  rel_url: true
+  rel_url: false
   button: false
 
 nav_sort: case_insensitive
@@ -31,7 +33,10 @@ aux_links:
     - "https://github.com/cliffweng/study-guides"
 aux_links_new_tab: true
 
-footer_content: "Copyright &copy; 2026. Distributed under the MIT License."
+footer_content: "Copyright &copy; 2026. Distributed under the <a href=\"LICENSE\">MIT License</a>."
+
+sass:
+  style: compressed
 
 back_to_top: true
 back_to_top_text: "Back to top"
